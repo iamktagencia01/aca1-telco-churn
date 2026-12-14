@@ -1,6 +1,6 @@
 # ACA 1 — Telco Customer Churn
 
-Aplicación interactiva en Streamlit para estimar la probabilidad de abandono de clientes de telecomunicaciones.
+Aplicación interactiva en Streamlit con una ruta guiada de 5 pasos para entender el churn, comparar tres modelos y simular el riesgo de un cliente con pocos datos.
 
 **Materia:** Aprendizaje Automático · Especialización en Inteligencia Artificial — CUN  
 **Grupo 7:** Marlio Darío Damián Torres · María Fernanda Echeverri Díaz · Álvaro Javier Hernández Nieto · Yeferson Payares Ayala · Yeferson Tamayo  
